@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+    <style>
+        .box1{
+            width: 500px;
+            height: 300px;
+            background-color:rgb(57, 155, 57);
+            position: relative;
+            margin: auto;
+            margin-top: 100px;
+        }
+        .box2{
+            width: 200px;
+            height: 200px;
+            background-color:red;
+            position: absolute;
+            margin: 50px 150px;
+            border-radius: 0;
+            transition: 5sec;
+        }
+        .box1:hover .box2{
+            background-color: red;
+            transform: rotate(4507deg);
+            transition: 20s;
+        }
+        .box3{
+            width: 500px;
+            height: 300px;
+            background-color:rgb(57, 155, 57);
+            position: relative;
+            margin: auto;
+            margin-top: 20px;
+            background: linear-gradient(90deg, red, blue);
+        }
+        .box4{
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(60deg,rgb(37, 37, 232),rgb(233, 25, 25));
+            position: absolute;
+            margin: 50px 150px;
+            transition: 2s;
+            border-radius: 10% 20%  10%;
+        }
+        .box3:hover .box4{
+            background: linear-gradient(60deg,rgb(236, 66, 66),rgb(55, 48, 236));
+            transform: rotate(360deg, 50% 50%);
+            border-radius: 50% 0% 50%;
+        }
+        .box5{
+            width: 500px;
+            height: 300px;
+            margin: 20px auto;
+            background-color:rgb(200, 8, 8);
+        }
+            .box5 img{
+                width: 150px;
+                height: 200px;
+                margin-left: 160px;
+                margin-top: 50px;
+                transition: 2s;
+            }
+            .box5:hover img{
+                transform: scale(1.5);
+                
+            }
+        
+    </style>
+<body>
+    <div class="box1">
+        <div class="box2">
+
+        </div>
+    </div>
+    <div class="box3">
+        <div class="box4"></div>
+    </div>
+    <div class="box5">
+        <img src="cute-cartoon-kid-posing-portrait.png" alt="">
+    </div>
+</body>
+</html>
